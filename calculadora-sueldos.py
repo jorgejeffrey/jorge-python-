@@ -1,0 +1,5 @@
+nombre = input("ingrsa tu nombre")
+sueldo = float(input("cuanto ganas mensual"))
+print("hola", nombre)
+print("tu sueldo anual es de :", sueldo * 12)
+print("tu sueldo con aumento es:", sueldo * 0.10 + sueldo)
